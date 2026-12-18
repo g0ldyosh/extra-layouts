@@ -1,4 +1,4 @@
-// Lug's Delightful Dioramas (Console Compatible)
+// Lug's Delightful Dioramas (v1.02)
 // layout edited by @g0ldyosh
 {
 	"courseDescription":[
@@ -15,7 +15,7 @@
 	],
 	"secretDescription":[
 		{"text":"Quantum Cube","Type":2},
-		{"text":"Ye","starMask":7,"offset":34,"Type":1},
+		{"text":"Ye","starMask":7,"offset":30,"Type":1},
 		{"text":"Gr","starMask":7,"offset":31,"Type":1},
 		{"text":"Bl","starMask":7,"offset":33,"Type":1},
 		{"text":"Re","starMask":7,"offset":32,"Type":1},
